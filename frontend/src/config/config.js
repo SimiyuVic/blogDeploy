@@ -3,7 +3,7 @@ const config = {
         apiUrl: "http://localhost:3001"
     },
     production: {
-        apiUrl: ""
+        apiUrl: "https://blogdeploy-f20r.onrender.com"
     }
 };
 
